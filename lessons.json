@@ -1,5 +1,5 @@
 {
-  "current": "vetements2-2026-11-16",
+  "current": "description-2026-11-30",
   "lessons": [
     {
       "id": "automne-2026-10-05",
@@ -1728,6 +1728,388 @@
         "Dictée de 11 elementos: un chapeau, une tuque, des mitaines, des gants, une chemise, un cache-oreilles, des pantoufles, des collants, des sandales, une blouse y «Je porte».",
         "Números: saltos de 10 de 0 a 200 (0, 10, 20…). La hoja los muestra en cifras; en la app aparece también la palabra como ayuda.",
         "La foto no muestra con claridad el día de la dictée; se puso «jeudi 19 novembre»."
+      ]
+    },
+    {
+      "id": "description-2026-11-30",
+      "date": "2026-11-30",
+      "title": "La description physique",
+      "subtitle": "Semaine du 30 novembre au 4 décembre",
+      "due": "Pour lundi 30 novembre",
+      "dictationDay": "jeudi 3 décembre",
+      "words": [
+        {
+          "art": "Il est",
+          "noun": "jeune",
+          "es": "él es joven",
+          "page": 1,
+          "pic": "art:il jeune"
+        },
+        {
+          "art": "Elle est",
+          "noun": "jeune",
+          "es": "ella es joven",
+          "page": 1,
+          "pic": "art:elle jeune",
+          "dict": true
+        },
+        {
+          "art": "Il est",
+          "noun": "âgé",
+          "es": "él es mayor (de edad)",
+          "page": 1,
+          "pic": "art:il âgé"
+        },
+        {
+          "art": "Il est",
+          "noun": "vieux",
+          "es": "él es viejo",
+          "page": 1,
+          "pic": "art:il âgé",
+          "dict": true
+        },
+        {
+          "art": "Elle est",
+          "noun": "âgée",
+          "es": "ella es mayor (de edad)",
+          "page": 1,
+          "pic": "art:elle âgée"
+        },
+        {
+          "art": "Elle est",
+          "noun": "vieille",
+          "es": "ella es vieja",
+          "page": 1,
+          "pic": "art:elle âgée"
+        },
+        {
+          "art": "Il est",
+          "noun": "beau",
+          "es": "él es guapo",
+          "page": 1,
+          "pic": "art:il beau",
+          "dict": true
+        },
+        {
+          "art": "Elle est",
+          "noun": "belle",
+          "es": "ella es guapa (bonita)",
+          "page": 1,
+          "pic": "art:elle belle",
+          "dict": true
+        },
+        {
+          "art": "Il est",
+          "noun": "laid",
+          "es": "él es feo",
+          "page": 1,
+          "pic": "art:il laid"
+        },
+        {
+          "art": "Il est",
+          "noun": "moche",
+          "es": "él es feo (más informal)",
+          "page": 1,
+          "pic": "art:il laid"
+        },
+        {
+          "art": "Elle est",
+          "noun": "laide",
+          "es": "ella es fea",
+          "page": 1,
+          "pic": "art:elle laide"
+        },
+        {
+          "art": "Elle est",
+          "noun": "moche",
+          "es": "ella es fea (más informal)",
+          "page": 1,
+          "pic": "art:elle laide"
+        },
+        {
+          "art": "Il est",
+          "noun": "grand",
+          "es": "él es alto",
+          "page": 1,
+          "pic": "art:il grand",
+          "dict": true
+        },
+        {
+          "art": "Elle est",
+          "noun": "grande",
+          "es": "ella es alta",
+          "page": 1,
+          "pic": "art:elle grande"
+        },
+        {
+          "art": "Il est",
+          "noun": "petit",
+          "es": "él es pequeño (bajito)",
+          "page": 2,
+          "pic": "art:il petit",
+          "dict": true
+        },
+        {
+          "art": "Elle est",
+          "noun": "petite",
+          "es": "ella es pequeña (bajita)",
+          "page": 2,
+          "pic": "art:elle petite"
+        },
+        {
+          "art": "Il est",
+          "noun": "gros",
+          "es": "él es gordo",
+          "page": 2,
+          "pic": "art:il gros"
+        },
+        {
+          "art": "Il est",
+          "noun": "obèse",
+          "es": "él es obeso",
+          "page": 2,
+          "pic": "art:il gros"
+        },
+        {
+          "art": "Elle est",
+          "noun": "grosse",
+          "es": "ella es gorda",
+          "page": 2,
+          "pic": "art:elle grosse"
+        },
+        {
+          "art": "Elle est",
+          "noun": "obèse",
+          "es": "ella es obesa",
+          "page": 2,
+          "pic": "art:elle grosse"
+        },
+        {
+          "art": "Il est",
+          "noun": "mince",
+          "es": "él es delgado",
+          "page": 2,
+          "pic": "art:il mince"
+        },
+        {
+          "art": "Elle est",
+          "noun": "mince",
+          "es": "ella es delgada",
+          "page": 2,
+          "pic": "art:elle mince",
+          "dict": true
+        },
+        {
+          "art": "Elle a des",
+          "noun": "cheveux noirs",
+          "es": "ella tiene el pelo negro",
+          "page": 2,
+          "pic": "art:cheveux noirs",
+          "dict": true
+        },
+        {
+          "art": "Elle est",
+          "noun": "brune",
+          "es": "ella es morena (pelo oscuro)",
+          "page": 2,
+          "pic": "art:cheveux noirs"
+        },
+        {
+          "art": "Elle a des",
+          "noun": "cheveux châtain",
+          "es": "ella tiene el pelo castaño",
+          "page": 2,
+          "pic": "art:cheveux châtain"
+        },
+        {
+          "art": "Elle a des",
+          "noun": "cheveux blonds",
+          "es": "ella tiene el pelo rubio",
+          "page": 2,
+          "pic": "art:cheveux blonds"
+        },
+        {
+          "art": "Elle est",
+          "noun": "blonde",
+          "es": "ella es rubia",
+          "page": 2,
+          "pic": "art:cheveux blonds"
+        },
+        {
+          "art": "Elle a des",
+          "noun": "cheveux roux",
+          "es": "ella tiene el pelo pelirrojo",
+          "page": 2,
+          "pic": "art:cheveux roux"
+        },
+        {
+          "art": "Elle est",
+          "noun": "rousse",
+          "es": "ella es pelirroja",
+          "page": 2,
+          "pic": "art:cheveux roux"
+        },
+        {
+          "art": "Elle a des",
+          "noun": "cheveux gris",
+          "es": "ella tiene el pelo gris",
+          "page": 2,
+          "pic": "art:cheveux gris"
+        },
+        {
+          "art": "Il a les",
+          "noun": "cheveux blancs",
+          "es": "él tiene el pelo blanco",
+          "page": 2,
+          "pic": "art:cheveux blancs"
+        },
+        {
+          "art": "Il a les",
+          "noun": "yeux noirs",
+          "es": "él tiene los ojos negros",
+          "pic": "art:yeux noirs",
+          "dict": true,
+          "where": "Dictée"
+        }
+      ],
+      "dictation": [
+        {
+          "text": "Il est beau.",
+          "es": "Él es guapo.",
+          "pic": "art:il beau"
+        },
+        {
+          "text": "Elle est belle.",
+          "es": "Ella es guapa.",
+          "pic": "art:elle belle"
+        },
+        {
+          "text": "Il est grand.",
+          "es": "Él es alto.",
+          "pic": "art:il grand"
+        },
+        {
+          "text": "Elle est jeune.",
+          "es": "Ella es joven.",
+          "pic": "art:elle jeune"
+        },
+        {
+          "text": "Il est petit.",
+          "es": "Él es pequeño (bajito).",
+          "pic": "art:il petit"
+        },
+        {
+          "text": "Elle est mince.",
+          "es": "Ella es delgada.",
+          "pic": "art:elle mince"
+        },
+        {
+          "text": "Elle a des cheveux noirs.",
+          "es": "Ella tiene el pelo negro.",
+          "pic": "art:cheveux noirs"
+        },
+        {
+          "text": "Il a les yeux noirs.",
+          "es": "Él tiene los ojos negros.",
+          "pic": "art:yeux noirs"
+        },
+        {
+          "text": "Il est vieux.",
+          "es": "Él es viejo.",
+          "pic": "art:il âgé"
+        }
+      ],
+      "ui": {
+        "mots": {
+          "name": "Copier les mots",
+          "sub": "Feuille : La description physique, pages 1 et 2",
+          "es": "Copiar las palabras (hoja de descripción física)",
+          "title": "Copier les mots, feuille pages 1 et 2",
+          "how": "Cherche l'image sur ta feuille. Copie les mots dans ton cahier maison. Puis touche « J'ai copié ».",
+          "howEs": "Busca la imagen en tu hoja. Copia las palabras en tu cuaderno de casa. Luego toca «J'ai copié».",
+          "endText": "Tu as copié les mots de la feuille : La description physique."
+        }
+      },
+      "phrases": [
+        {
+          "pre": "Mon ami est ",
+          "post": ".",
+          "es": "Mi amigo es…",
+          "chips": [
+            "grand",
+            "petit",
+            "jeune",
+            "mince",
+            "beau",
+            "gros"
+          ]
+        },
+        {
+          "pre": "Ma maman est ",
+          "post": ".",
+          "es": "Mi mamá es…",
+          "chips": [
+            "belle",
+            "grande",
+            "jeune",
+            "mince",
+            "blonde",
+            "brune"
+          ]
+        },
+        {
+          "pre": "Mon grand-père est ",
+          "post": ".",
+          "es": "Mi abuelo es…",
+          "chips": [
+            "vieux",
+            "âgé",
+            "petit",
+            "grand",
+            "gros",
+            "mince"
+          ]
+        },
+        {
+          "pre": "Elle a des ",
+          "post": ".",
+          "es": "Ella tiene…",
+          "chips": [
+            "cheveux noirs",
+            "cheveux blonds",
+            "cheveux roux",
+            "cheveux gris",
+            "cheveux châtain"
+          ]
+        },
+        {
+          "pre": "Il a les ",
+          "post": ".",
+          "es": "Él tiene…",
+          "chips": [
+            "yeux noirs",
+            "cheveux blancs",
+            "cheveux noirs"
+          ]
+        }
+      ],
+      "numbers": {
+        "from": 100,
+        "to": 150,
+        "step": 1,
+        "ico": "100",
+        "sub": "Compter de 100 à 150",
+        "title": "Les nombres de 100 à 150",
+        "es": "Los números del 100 al 150 (101, 102, 103…)",
+        "how": "Regarde le grand carré vert (100), les bâtons bleus (dizaines) et les cubes jaunes (unités). Quel est le nombre ? Touche l'image pour vérifier, puis écris-le dans ton cahier : 101, 102, 103…",
+        "howEs": "Mira el cuadrado verde grande (100), las barras azules (decenas) y los cubos amarillos (unidades). ¿Cuál es el número? Toca la imagen para comprobar y escríbelo en tu cuaderno: 101, 102, 103…",
+        "endText": "Tu as compté de 100 à 150."
+      },
+      "notes": [
+        "Hoja de la semana del 30 de noviembre al 4 de diciembre de 2026 (Madame Devina, 701): hoja «La description physique» págs. 1 y 2; copiar las palabras en el cahier maison y escribir 5 frases con palabras a elegir, para el lunes 30 de noviembre.",
+        "Dictée de 9 frases: Il est beau. Elle est belle. Il est grand. Elle est jeune. Il est petit. Elle est mince. Elle a des cheveux noirs. Il a les yeux noirs. Il est vieux.",
+        "Números: escribir del 100 al 150 (101, 102, 103…). La hoja los pide en cifras; en la app aparece también la palabra como ayuda.",
+        "La foto no muestra con claridad el día de la dictée; se puso «jeudi 3 décembre»."
       ]
     }
   ]

@@ -60,7 +60,7 @@
   /* ---------- Lecciones ---------- */
   var LESSONS = [], CURRENT = null;
   function artHTML(a) {
-    var l = (a || '').toLowerCase(), c = (l === 'un' || l === 'le') ? ' m' : (l === 'une' || l === 'la') ? ' f' : '';
+    var l = (a || '').toLowerCase(), c = (l === 'un' || l === 'le' || l.indexOf('il ') === 0) ? ' m' : (l === 'une' || l === 'la' || l.indexOf('elle ') === 0) ? ' f' : '';
     return '<span class="art' + c + '">' + a + '</span>';
   }
   function wordHTML(w) { return w.art ? artHTML(w.art) + (w.art === "l'" ? '' : ' ') + w.noun : w.noun; }
@@ -91,7 +91,7 @@
     if (k === 'mots') { var um = (l.ui && l.ui.mots) || {}; return { ico: 'Aa', name: um.name || 'Copier les mots', sub: um.sub || ('Lexique' + (pagesText(l) ? ', ' + pagesText(l) : '')), es: um.es || 'Copiar las palabras', total: l.words.length }; }
     if (k === 'phrases') return { ico: 'Je.', name: '5 phrases', sub: 'Avec une majuscule et un point', es: 'Cinco frases', total: (l.phrases || []).length };
     if (k === 'nombres') { var n = l.numbers; if (n.game === 'pierres') return { ico: '1·3', name: n.title || 'Les nombres impairs', sub: 'Saute de pierre en pierre', es: n.es || '', total: numList(l).length }; return { ico: n.ico || String(n.from), name: n.title || ('Les nombres de ' + n.from + ' à ' + n.to), sub: n.sub || ('Math' + (n.page ? ', page ' + n.page : '')), es: n.es || ('Los números del ' + n.from + ' al ' + n.to), total: numList(l).length }; }
-    if (k === 'dictee') { if (l.dictation && l.dictation.length) return { ico: 'ABC', name: 'La dictée', sub: l.dictation.length + ' phrases à étudier', es: 'El dictado: cinco frases', total: l.dictation.length }; return { ico: 'ABC', name: 'La dictée', sub: dictWords(l).length + ' mots à étudier', es: 'El dictado', total: dictWords(l).length }; }
+    if (k === 'dictee') { if (l.dictation && l.dictation.length) return { ico: 'ABC', name: 'La dictée', sub: l.dictation.length + ' phrases à étudier', es: 'El dictado: ' + l.dictation.length + ' frases', total: l.dictation.length }; return { ico: 'ABC', name: 'La dictée', sub: dictWords(l).length + ' mots à étudier', es: 'El dictado', total: dictWords(l).length }; }
     if (k === 'jours') return { ico: 'L–D', name: 'Les jours de la semaine', sub: 'Du lundi au dimanche', es: 'Los días de la semana', total: 7 };
   }
   function hasKind(l, k) {
